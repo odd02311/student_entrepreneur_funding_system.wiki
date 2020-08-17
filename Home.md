@@ -5,8 +5,7 @@ which is also a platform for companies or investors to discover the productions 
 
 **Current status**: in progress of implementation
 
-Desired features:
-
+**Desired features**:
 1.Login/register
 2.Simple searching
 3.Students can generate their own main page for displaying their characters or productions
