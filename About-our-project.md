@@ -5,20 +5,19 @@ which is also a platform for companies or investors to discover the productions 
 
 **Current status**: in progress of implementation
 
-**Desired features**:
-1.Login/register
-2.Simple searching
-3.Students can generate their own main page for displaying their characters or productions
-4.management system
-for users:
-  -modify account information
-  -file(pictures/video) upload supported and online playing
-  -manage posts
+**User stories**:
+* Login/register
+* Simple searching
+* Students generate their own main page for displaying their characters or productions
+* management system
+  * for users:
+     * modify account information
+     * upload file(pictures/video) and support online playing
+     * manage posts
+  * for administrator
+     * generate reports
+     * manage the content of the website(accounts, posts)
 
-for administrator
-   - generate reports
-   - manage the content of the website(accounts, posts)
-
-5.users can comment on others' posts(like, dislike, comment)
-6.an user can be followed by others, system notifications will be send to followers if the user updates an item
-7.allow users to communicate with each other(text chat function)
+* userscomment on others' posts(like, dislike, comment)
+* user follows others, system notifications will be send to followers if the user updates an item
+* users communicates with each other(text chat function)
