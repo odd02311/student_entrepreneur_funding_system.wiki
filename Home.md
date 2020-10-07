@@ -20,4 +20,3 @@ which is also a platform for companies or investors to discover the productions 
 
 * userscomment on others' posts(like, dislike, comment)
 * user follows others, system notifications will be send to followers if the user updates an item
-* users communicates with each other(text chat function)
