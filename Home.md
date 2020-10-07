@@ -8,6 +8,10 @@ which is also a platform for companies or investors to discover the productions 
 
 **Current status**: completed 3 scrum sprints (2 weeks for each)
 
+* Backend: PHP
+* Database: mysql
+* Frontend: html css bootstrap jQuery
+
 ## User stories:
 * Login/register
 * Simple searching
