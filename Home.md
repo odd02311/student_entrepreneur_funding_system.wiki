@@ -46,4 +46,4 @@ phpunit login_test.php
 phpunit register_test.php
 
 casperjs test login_test.js
-casperjs test register_test.js
+casperjs test register_test.js 
